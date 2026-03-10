@@ -1,0 +1,22 @@
+name = "lista-parceira-bot"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# D1 Database Binding
+[[d1_databases]]
+binding = "DB"
+database_name = "lista_telegram"
+database_id = "e76bf1ca-00ac-4d12-bb21-827dcb95ae0e"
+     
+# Cron Trigger (Every 4 hours)
+[triggers]
+crons = ["0 */2 * * *"]
+
+# Service Binding (To allow self-fetching for batching)
+[[services]]
+binding = "SELF_SERVICE"
+service = "lista-parceira-bot"
+
+[vars]
+TELEGRAM_BOT_TOKEN = "8464191573:AAFlpUd42Y40VWsaXc0WQmrHI_c-6XQoRwI" 
+TELEGRAM_ADMIN_ID = "8238367877"

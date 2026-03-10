@@ -1,0 +1,19 @@
+name = "lista-parceira-bot"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+# TELEGRAM_BOT_TOKEN = "your_bot_token"
+# TELEGRAM_ADMIN_ID = "your_admin_id"
+
+[[d1_databases]]
+binding = "DATABASE"
+database_name = "lista_parceira_db"
+database_id = "3bb8bfbe-e6b7-406f-a4fd-59a60f67805c"
+
+[[services]]
+binding = "SELF_SERVICE"
+service = "lista-parceira-bot"
+
+[triggers]
+crons = ["0 */2 * * *"] # Every 2 hours
